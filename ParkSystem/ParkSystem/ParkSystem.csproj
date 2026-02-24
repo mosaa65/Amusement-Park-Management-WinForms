@@ -1,0 +1,80 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AForge.Video.DirectShow" Version="2.2.5" />
+    <PackageReference Include="Ding.QRCode.ZXing" Version="1.1.8" />
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="6.0.1" />
+    <PackageReference Include="MySql.Data" Version="9.2.0" />
+    <PackageReference Include="System.Drawing.Common" Version="9.0.1" />
+    <PackageReference Include="Zen.Barcode.Rendering.Framework" Version="3.1.10729.1" />
+    <PackageReference Include="Zen.Barcode.Rendering.Framework.Web" Version="3.1.10729.1" />
+    <PackageReference Include="ZXing.Net" Version="0.16.10" />
+    <PackageReference Include="ZXing.Net.Bindings.SkiaSharp" Version="0.16.21" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="AForge">
+      <HintPath>..\..\WinFormsApp3\WinFormsApp3\bin\Debug\net8.0-windows\AForge.dll</HintPath>
+    </Reference>
+    <Reference Include="AForge.Video">
+      <HintPath>..\..\WinFormsApp3\WinFormsApp3\bin\Debug\net8.0-windows\AForge.Video.dll</HintPath>
+    </Reference>
+    <Reference Include="AForge.Video.DirectShow">
+      <HintPath>..\..\WinFormsApp3\WinFormsApp3\bin\Debug\net8.0-windows\AForge.Video.DirectShow.dll</HintPath>
+    </Reference>
+    <Reference Include="Ding.QRCode">
+      <HintPath>..\..\WinFormsApp3\WinFormsApp3\bin\Debug\net8.0-windows\Ding.QRCode.dll</HintPath>
+    </Reference>
+    <Reference Include="Ding.QRCode.ZXing">
+      <HintPath>..\..\WinFormsApp3\WinFormsApp3\bin\Debug\net8.0-windows\Ding.QRCode.ZXing.dll</HintPath>
+    </Reference>
+    <Reference Include="MySql.Data">
+      <HintPath>..\..\..\..\Downloads\mysql.data (4)\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Drawing.Common">
+      <HintPath>..\..\WinFormsApp3\WinFormsApp3\bin\Debug\net8.0-windows\System.Drawing.Common.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Private.Windows.Core">
+      <HintPath>..\..\WinFormsApp3\WinFormsApp3\bin\Debug\net8.0-windows\System.Private.Windows.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Zen.Barcode.Core">
+      <HintPath>..\..\WinFormsApp3\WinFormsApp3\bin\Debug\net8.0-windows\Zen.Barcode.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="ZKWeb.System.Drawing">
+      <HintPath>..\..\WinFormsApp3\WinFormsApp3\bin\Debug\net8.0-windows\ZKWeb.System.Drawing.dll</HintPath>
+    </Reference>
+    <Reference Include="zxing">
+      <HintPath>..\..\..\..\Downloads\net35-20250125T155140Z-001\net35\zxing.dll</HintPath>
+    </Reference>
+    <Reference Include="ZXing.Windows.Compatibility">
+      <HintPath>..\..\WinFormsApp3\WinFormsApp3\bin\Debug\net8.0-windows\ZXing.Windows.Compatibility.dll</HintPath>
+    </Reference>
+    <Reference Include="ZXing.ZKWeb.System.Drawing">
+      <HintPath>..\..\WinFormsApp3\WinFormsApp3\bin\Debug\net8.0-windows\ZXing.ZKWeb.System.Drawing.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Properties\Resources.Designer.cs">
+      <DesignTime>True</DesignTime>
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Update="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+
+</Project>

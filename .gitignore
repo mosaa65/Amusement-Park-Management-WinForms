@@ -1,0 +1,20 @@
+# C# / Visual Studio Ignore
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio folders/files
+.vs/
+*.user
+*.suo
+*.userosprefs
+*.sln.docstates
+
+# Archives
+*.rar
+*.zip
+*.7z
+
+# Misc
+*.log
